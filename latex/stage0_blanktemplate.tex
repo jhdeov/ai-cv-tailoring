@@ -1,3 +1,24 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% Custom formatting definitions
+\definecolor{primary}{RGB}{30, 30, 30}
+\definecolor{linkcolor}{RGB}{0, 50, 150}
+\hypersetup{colorlinks=true, urlcolor=linkcolor, linkcolor=primary}
+
+\urlstyle{same}
+\pagestyle{empty}
+
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{5pt}
+\setlist[itemize]{leftmargin=15pt, nosep, itemsep=3pt}
+
+\begin{document}
 
 \begin{center}
  {\LARGE \bfseries FirstName LastName} \\ \vspace{4pt}
@@ -64,3 +85,4 @@ Summary of myself in 3-4 lines.
 \textbf{School} - \textit{Degree} \hfill Year 
 
 
+\end{document}

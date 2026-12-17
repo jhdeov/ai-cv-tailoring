@@ -4,6 +4,8 @@
 
 This repository presents a workflow for using AI to create and tailor CVs efficiently. Instead of rewriting your CV from scratch for every job application, you build a comprehensive bank of professional experiences, filter it for a particular career field, and selectively tailor it to individual job descriptions.
 
+This workflow grew out of my experience with structured authoring as a technical editor and my somewhat excessive use of LaTeX for publishing research in (computational) linguistics. The former taught me the principles of content reuse and version control, while the latter taught me how to optimize document layout and exercise precise control over formatting and length.
+
 The workflow is particularly useful if you are applying to jobs across multiple career fields or have a diverse professional background. As a personal anecdote, I used this workflow to apply for over 1,000 jobs in four months while maintaining factual accuracy and tailoring my CVs to individual job descriptions, rather than submitting generic CVs or fabricating qualifications.
 
 I developed this workflow using [Overleaf](https://www.overleaf.com/) as my LaTeX editor and ChatGPT as my AI assistant. You do not need to use LaTeX: you can use Microsoft Word, Google Docs, Markdown, DITA, or another authoring system. I chose LaTeX and Overleaf for precise length control, the ability to comment out reserve content, and version control through Overleaf's labeled version history. The workflow is not specific to Overleaf, LaTeX, or ChatGPT.

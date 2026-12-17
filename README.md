@@ -14,7 +14,7 @@ I developed this workflow using [Overleaf](https://www.overleaf.com/) as my LaTe
 
 In this video, I demonstrate the workflow using my own CV in Overleaf and ChatGPT, showing how I create, tailor, and manage my LaTeX CVs in practice.
 
-[Watch the tutorial](tutorial_demo.mp4)
+[Watch the tutorial demo](https://youtu.be/9oJBtzamH20)
 
 ## Workflow overview
 

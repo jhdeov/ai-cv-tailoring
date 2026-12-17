@@ -106,6 +106,8 @@ I use the version history and labeling functionality in Overleaf. If you use ano
 
 ## Stage 3: Tailor to an individual job posting
 
+Look for job postings that are relevant to your field. I personally recommend applying to jobs on [HiringCafe.com](hiringcafe.com) and using daily email alerts for new postings.
+
 Provide the AI with the job description, your master-field CV (including the reserve bank), and [Prompt 3](prompts/prompt3_tailorcv.md). Specify the number of additional two-line bullets that can fit on the first page.
 
 The AI will review the reserve bank and recommend changes using three main operations:
